@@ -2,6 +2,27 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   
   <url>
+    <loc>https://blog.canyie.top/2026/03/18/android-security-bulletin-index-2026/</loc>
+    
+    <lastmod>2026-11-18T01:39:24.771Z</lastmod>
+    
+  </url>
+  
+  <url>
+    <loc>https://blog.canyie.top/2026/03/17/telegram-channel-backup/</loc>
+    
+    <lastmod>2026-11-04T08:24:05.667Z</lastmod>
+    
+  </url>
+  
+  <url>
+    <loc>https://blog.canyie.top/about/index.html</loc>
+    
+    <lastmod>2026-10-20T07:19:53.768Z</lastmod>
+    
+  </url>
+  
+  <url>
     <loc>https://blog.canyie.top/2024/04/18/android-security-bulletin-index/</loc>
     
     <lastmod>2026-10-05T09:36:11.396Z</lastmod>
@@ -9,23 +30,9 @@
   </url>
   
   <url>
-    <loc>https://blog.canyie.top/2026/03/18/android-security-bulletin-index-2026/</loc>
-    
-    <lastmod>2026-10-05T09:34:52.965Z</lastmod>
-    
-  </url>
-  
-  <url>
     <loc>https://blog.canyie.top/friends/index.html</loc>
     
     <lastmod>2026-10-05T09:25:11.286Z</lastmod>
-    
-  </url>
-  
-  <url>
-    <loc>https://blog.canyie.top/about/index.html</loc>
-    
-    <lastmod>2026-10-05T09:23:00.173Z</lastmod>
     
   </url>
   
@@ -61,13 +68,6 @@
     <loc>https://blog.canyie.top/2026/07/08/CVE-2026-0091/</loc>
     
     <lastmod>2026-07-08T09:51:33.030Z</lastmod>
-    
-  </url>
-  
-  <url>
-    <loc>https://blog.canyie.top/2026/03/17/telegram-channel-backup/</loc>
-    
-    <lastmod>2026-05-28T11:05:54.023Z</lastmod>
     
   </url>
   
